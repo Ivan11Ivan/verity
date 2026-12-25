@@ -1,0 +1,2 @@
+# verity
+a^2 + 2ab + b^2
